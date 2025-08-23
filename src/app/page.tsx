@@ -8,7 +8,7 @@ import { SiDailydotdev } from "react-icons/si";
 import { FaInstagram } from "react-icons/fa";
 import { IoMailUnreadOutline } from "react-icons/io5";
 import { FiLinkedin, FiGithub, FiMoon, FiSun } from "react-icons/fi";
-
+import { AppleHelloEnglishEffect } from "@/components/ui/shadcn-io/apple-hello-effect";
 
 
 const cards = [
@@ -40,7 +40,7 @@ const cards = [
     ),
   },
   {
-    className: "col-span-1 row-span-1 hover:bg-stone-900/20 duration-300",
+    className: "col-span-1 row-span-1 hover:bg-stone-900/20 duration-300 hover:scale-110",
     content: (
       <SocialLink href="https://x.com/attila_giczi" label="Follow me on X">
         <FaXTwitter />
@@ -48,7 +48,7 @@ const cards = [
     )
   },
   {
-    className: "col-span-1 row-span-1 hover:bg-stone-900/20 duration-300",
+    className: "col-span-1 row-span-1 hover:bg-stone-900/20 duration-300 hover:scale-110",
     content: (
       <SocialLink href="https://app.daily.dev/gicziattila" label="Follow me on daily.dev">
         <SiDailydotdev />
@@ -56,7 +56,7 @@ const cards = [
     )
   },
   {
-    className: "col-span-1 row-span-1 hover:bg-pink-500 duration-300",
+    className: "col-span-1 row-span-1 hover:bg-pink-500 duration-300 hover:scale-110",
     content: (
       <SocialLink href="https://www.instagram.com/giczi_attila/" label="Follow me on instagram">
         <FaInstagram />
@@ -64,7 +64,7 @@ const cards = [
     )
   },
   {
-    className: "col-span-1 row-span-1 hover:bg-blue-400 duration-300",
+    className: "col-span-1 row-span-1 hover:bg-blue-400 duration-300 hover:scale-110",
     content: (
       <SocialLink href="https://www.linkedin.com/in/attila-giczi-7445bb290/" label="Follow me on LinkedIn">
         <FiLinkedin />
@@ -72,7 +72,7 @@ const cards = [
     )
   },
   {
-    className: "col-span-1 row-span-1 hover:bg-blue-400 duration-300",
+    className: "col-span-1 row-span-1 hover:bg-blue-400 duration-300 hover:scale-110",
     content: (
       <SocialLink href="https://www.facebook.com/gicziattila12/" label="Follow me on Facebook">
         <LuFacebook />
@@ -89,12 +89,19 @@ const cards = [
   },
   { className: "col-span-3 row-span-4", content: <div className="p-5 flex flex-col gap-2" /> },
   { className: "col-span-2 row-span-3", content: <div className="p-5 flex flex-col gap-2" /> },
-  { className: "col-span-3 row-span-3", content: <div className="p-5 flex flex-col gap-2" /> },
+  {
+    className: "col-span-3 row-span-3 flex justify-center items-center",
+    content: (
+      <div className="">
+        <AppleHelloEnglishEffect speed={1.1} />
+      </div>
+    )
+  },
   { className: "col-span-3 row-span-3", content: <div className="p-5 flex flex-col gap-2" /> },
   { className: "col-span-4 row-span-3", content: <div className="p-5 flex flex-col gap-2" /> },
   { className: "col-span-3 row-span-3", content: <div className="p-5 flex flex-col gap-2" /> },
   {
-    className: "col-span-1 row-span-1 hover:bg-stone-900/20 duration-300",
+    className: "col-span-1 row-span-1 hover:bg-stone-900/20 duration-300 hover:scale-110",
     content: (
       <SocialLink href="https://github.com/gicziAttila" label="Follow me on Github">
         <FiGithub />
@@ -130,7 +137,7 @@ export default function Home() {
   themedCards[themedCards.length - 2] = {
     ...themedCards[themedCards.length - 2],
     content: (
-      <div className="p-5 flex flex-col gap-2">
+      <div className="p-5 flex flex-col gap-2 ">
         <button
           className="flex justify-center text-5xl w-full cursor-pointer"
           aria-label="Switch to dark mode"
