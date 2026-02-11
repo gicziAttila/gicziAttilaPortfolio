@@ -11,7 +11,7 @@ export default function SocialLink({href, label, children}: SocialLinkProps){
         target="_blank" 
         rel="noopener noreferrer"
         aria-label={label}>
-        <div className={`p-5 flex justify-center text-5xl`}>
+        <div className={`p-4 flex justify-center text-5xl`}>
             {children}
         </div>
     </a>
